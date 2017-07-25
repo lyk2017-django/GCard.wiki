@@ -67,10 +67,15 @@ _This Model Provides Us To Add A Product To Database._
 ```image = It contains product's as URL```
 ***
 ```python
-    def __str__(self):
-	return "Title: {title} \n Description: {desc} \n Price: {price} \n Image Url:  {im}".format(title=self.title, desc=self.desc, price=self.price, im=self.image)
+def __str__(self):
+    return "Title: {title} \n Description: {desc} \n Price: {price} \n Image Url:  {im}".format(title=self.title, desc=self.desc, price=self.price, im=self.image)
 ```
-
+**Example Result:**
+```Title: Logitech M130
+   Description: A Logitech Mouse with 4 Button in the Left side
+   Price: 70
+   Image Url: https://imageurl.com
+```
 ***
 
 ### card_digit_gen function
@@ -105,7 +110,11 @@ _This Model Provides Us To Generate Main Card._
 
 ***
 ```python
-    def __str__(self):
-	return "Card No: {dig} \n Card Balance: {bal} \n Is Card Used: {used} ".format(dig=self.digits, bal=self.balance, used=self.used)
+def __str__(self):
+    return "Card No: {dig} \n Card Balance: {bal} \n Is Card Used: {used} ".format(dig=self.digits, bal=self.balance, used=self.used)
+```
+**Example Result:**
+``` Card No: 6ff2dj5tad 
+    Card Balance: 50 
 ```
 *** 
