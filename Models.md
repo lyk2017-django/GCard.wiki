@@ -3,21 +3,40 @@ GCard is a open-source project for the contirbuting open-source system and we ar
 This Page is telling developers our model classes.
 
 ### card_digit_gen function
-`def card_digit_gen ():
-    return uuid.uuid4().hex[:8]`
-This function provides us to generate unique main car id 
+```python
+def card_digit_gen ():
+    return uuid.uuid4().hex[:8]
+```
+This function provides us to generate unique main card id 
 ## Card Model
-`python class Card(models.Model):
-     digits = models.CharField(max_length=8, default=card_digit_gen, unique=True)
-     balance = models.PositiveSmallIntegerField(default=0)
-     def __str__(self):
-         return "Card No: {no} \n Card Balance: {balance}".format(no=self.digits, balance=self.balance)`
-This Model Provides Us To Generate Main Card.
-**Digits: **
-`digits = generating unique id for main card`
-**Balance: **
-`balance = Storages Total Card Balance as Positive S. Integer`
-### Card's __str__
-`def __str__(self):
-    return "Card No: {no} \n Card Balance: {balance}".format(no=self.digits, balance=self.balance)`
+```python
+class Card(models.Model):
+    digits = models.CharField(max_length=8, default=card_digit_gen, unique=True)
+    balance = models.PositiveSmallIntegerField(default=0)
+    def __str__(self):
+        return "Card No: {no} \n Card Balance: {balance}".format(no=self.digits, balance=self.balance)
+```
+_This Model Provides Us To Generate Main Card._ 
+***
 
+**Digits:**
+```digits = generating unique id for main card```
+
+***
+
+**Balance:**
+```balance = Storages Total Card Balance as Positive S. Integer```
+
+***
+
+### Card's __str__
+```python
+def __str__(self):
+    return "Card No: {no} \n Card Balance: {balance}".format(no=self.digits, balance=self.balance)
+```
+**Example Result:**
+``` Card No: 6ff2dj5t 
+    Card Balance: 150 
+```
+
+***
