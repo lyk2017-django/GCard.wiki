@@ -40,3 +40,26 @@ def __str__(self):
 ```
 
 ***
+
+***
+## Product Model
+```python
+class Product(models.Model):
+    title = models.CharField(max_length=100)
+    desc = models.TextField()
+    price = models.PositiveSmallIntegerField(default=0)
+    image = models.URLField()
+    def __str__(self):
+	return "Title: {title} \n Description: {desc} \n Price: {price} \n Image Url:                             {im}".format(title=self.title, desc=self.desc, price=self.price, im=self.image)
+```
+_This Model Provides Us To Add A Product To Database._ 
+***
+**Title:**
+```title = It contains product's name```
+***
+**Desc:**
+```desc = It contains product's description```
+***
+**Price:**
+```price = It contains product's price as integer```
+***
